@@ -29,7 +29,6 @@ export default function Tips({ onUse }) {
           </li>
         ))}
       </ul>
-      <p className="note">✦ Contenido generado por IA</p>
     </section>
   );
 }

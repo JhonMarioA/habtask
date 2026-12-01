@@ -77,7 +77,6 @@ confirmación apunten bien.
   Los navegadores pueden retrasar la alarma si la pestaña lleva mucho tiempo en segundo plano;
   en el celular funciona mejor con la app instalada y abierta.
 - Las notificaciones requieren permiso del navegador (se pide al pulsar *Iniciar* por primera vez).
-- Los consejos de estudio son contenido general generado con IA.
 
 ## Estructura
 
