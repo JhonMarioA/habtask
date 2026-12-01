@@ -126,10 +126,6 @@ ul { padding: 0; list-style: none; }
 
 /* ============ Contenedor de pantallas ============ */
 .shell { max-width: 780px; margin: 0 auto; min-height: 100dvh; background: var(--surface); }
-@media (min-width: 820px) {
-  body { padding: 28px 0; }
-  .shell { min-height: calc(100dvh - 56px); border-radius: 28px; border: 1px solid var(--accent-soft); box-shadow: var(--shadow); }
-}
 .topbar { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: var(--head-bg); border-radius: inherit; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
 .topbar-title { flex: 1; text-align: center; font-weight: 800; letter-spacing: .06em; font-size: .9rem; color: var(--accent-strong); }
 .topbar.app .who { flex: 1; min-width: 0; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
