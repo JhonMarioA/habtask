@@ -1,4 +1,3 @@
--- HabTask: ejecuta este script completo en Supabase -> SQL Editor -> New query
 
 create table if not exists public.profiles (
   id uuid primary key references auth.users(id) on delete cascade,
@@ -41,7 +40,7 @@ create index if not exists tasks_user_idx on public.tasks(user_id);
 create index if not exists habits_user_idx on public.habits(user_id);
 create index if not exists sessions_user_idx on public.sessions(user_id);
 
--- Seguridad: cada persona solo ve y modifica sus propios datos
+
 alter table public.profiles enable row level security;
 alter table public.tasks    enable row level security;
 alter table public.habits   enable row level security;
